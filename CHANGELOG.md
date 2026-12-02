@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.26 - 2026-11-30
+
+- Update `lint-staged` 17.6.2.
+
 ## 2.2.25 - 2026-11-24
 
 - chore(deps): bump express-rate-limit from 8.7.4 to 8.7.5
