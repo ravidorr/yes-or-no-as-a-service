@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.28 - 2026-12-07
+
+- Update `lint-staged` 17.6.3, `stylelint` 18.2.0.
+
 ## 2.2.27 - 2026-12-03
 
 - chore(deps): bump cross-spawn from 7.0.6 to 7.1.2
