@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.29 - 2026-12-08
+
+- chore(deps-dev): bump minimatch from 11.0.9 to 11.0.11
+
 ## 2.2.28 - 2026-12-07
 
 - Update `lint-staged` 17.6.3, `stylelint` 18.2.0.
