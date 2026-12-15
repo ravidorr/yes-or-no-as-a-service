@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.30 - 2026-12-14
+
+- Update `lint-staged` 17.7.0.
+
 ## 2.2.29 - 2026-12-08
 
 - chore(deps-dev): bump minimatch from 11.0.9 to 11.0.11
