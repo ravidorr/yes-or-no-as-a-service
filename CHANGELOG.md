@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.35 - 2026-12-24
+
+- Update `semver` 7.8.6 to fix GHSA-rfgr-cjwv-66j6 (ReDoS).
+
 ## 2.2.34 - 2026-12-24
 
 - Update `markdownlint-cli2` ^0.25.0.
