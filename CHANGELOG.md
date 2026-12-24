@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.34 - 2026-12-24
+
+- Update `markdownlint-cli2` ^0.25.0.
+
 ## 2.2.33 - 2026-12-24
 
 - chore(deps): bump hono from 4.13.18 to 4.13.28
