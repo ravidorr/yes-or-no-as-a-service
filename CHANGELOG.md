@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.33 - 2026-12-24
+
+- chore(deps): bump hono from 4.13.18 to 4.13.28
+
 ## 2.2.32 - 2026-12-21
 
 - chore(deps): bump `@modelcontextprotocol/sdk` from 1.32.2 to 1.32.3 in the npm-production group
