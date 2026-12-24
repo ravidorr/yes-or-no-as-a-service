@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.32 - 2026-12-21
+
+- chore(deps): bump `@modelcontextprotocol/sdk` from 1.32.2 to 1.32.3 in the npm-production group
+
 ## 2.2.31 - 2026-12-15
 
 - chore(deps): bump express-rate-limit from 8.7.5 to 8.7.6
