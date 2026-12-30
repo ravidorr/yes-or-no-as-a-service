@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.36 - 2026-12-28
+
+- Update `lint-staged` 17.7.1, `stylelint` 18.3.0.
+
 ## 2.2.35 - 2026-12-24
 
 - Update `semver` 7.8.6 to fix GHSA-rfgr-cjwv-66j6 (ReDoS).
