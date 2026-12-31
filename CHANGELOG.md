@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.37 - 2026-12-31
+
+- Update `minimatch` 11.0.31 to fix GHSA-p9q2-3w37-w9wr (CPU denial of service).
+
 ## 2.2.36 - 2026-12-28
 
 - Update `lint-staged` 17.7.1, `stylelint` 18.3.0.
